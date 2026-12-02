@@ -1,0 +1,41 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Obscreen</Name>
+  <Repository>obscreen/obscreen:latest</Repository>
+  <Registry>https://hub.docker.com/r/obscreen/obscreen</Registry>
+  <Network>bridge</Network>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <!-- TODO before submission: replace with the Unraid forum support thread URL (also <Forum> in ca_profile.xml) -->
+  <Support>https://github.com/obscreen/obscreen/issues</Support>
+  <Project>https://obscreen.io</Project>
+  <Overview>Obscreen Studio is a self-hosted digital signage server. Its web interface lets you manage playlists, content and the players that display them on your screens.
+
+License: Obscreen is a commercial product. A license file (obscreen.lic) is required: a free Solo license (1 screen, personal use) is available from obscreen.io, and paid Basic and Premium plans are available. Upload the license in the web setup screen at first start, or place obscreen.lic in the license folder.
+
+Security: web authentication is disabled by default. Enable it in Settings, General, Security (default credentials are then admin / admin, change them immediately).
+
+Networking: this template uses bridge mode with zeroconf disabled. Automatic discovery of ObscreenOS devices needs host networking.
+
+Documentation: https://docs.obscreen.io</Overview>
+  <Category>Productivity: Tools:Utilities</Category>
+  <WebUI>http://[IP]:[PORT:5000]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/obscreen/unraid-templates/main/templates/obscreen.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/obscreen/unraid-templates/main/obscreen-icon.png</Icon>
+  <ExtraParams>--health-cmd="curl -fsS -o /dev/null http://localhost:5000/ || exit 1" --health-interval=30s --health-timeout=5s --health-retries=3 --health-start-period=30s</ExtraParams>
+  <PostArgs/>
+  <Requires>An Obscreen license file (obscreen.lic). A free Solo license (1 screen, personal use) is available at https://obscreen.io. Upload it in the web setup screen at first start, or place it in the license folder.</Requires>
+  <License>Proprietary (free Solo license for 1 screen, paid plans available)</License>
+  <ExtraSearchTerms>digital signage signage display screen kiosk playlist menu board narrowcasting</ExtraSearchTerms>
+  <Date>2026-12-02</Date>
+  <Changes>Initial Unraid template.</Changes>
+  <Config Name="WebUI port" Target="5000" Default="5000" Mode="tcp" Description="Web interface and player port." Type="Port" Display="always" Required="true" Mask="false">5000</Config>
+  <Config Name="Data" Target="/app/data" Default="/mnt/user/appdata/obscreen/data" Mode="rw" Description="SQLite database and uploaded content." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/obscreen/data</Config>
+  <Config Name="License" Target="/app/license" Default="/mnt/user/appdata/obscreen/license" Mode="rw" Description="Folder holding the license file obscreen.lic (free Solo license at obscreen.io)." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/obscreen/license</Config>
+  <Config Name="SECRET_KEY" Target="SECRET_KEY" Default="" Mode="" Description="Required. A long random string used to sign sessions, for example the output of: openssl rand -hex 32" Type="Variable" Display="always" Required="true" Mask="true"></Config>
+  <Config Name="External URL" Target="FROZEN_VAR_EXTERNAL_URL" Default="" Mode="" Description="Optional. URL your players use to reach this server, for example http://192.168.1.10:5000 or your reverse proxy URL." Type="Variable" Display="always" Required="false" Mask="false"></Config>
+  <Config Name="Behind reverse proxy" Target="BEHIND_REVERSE_PROXY" Default="false|true" Mode="" Description="Set to true only when Obscreen is served through a reverse proxy." Type="Variable" Display="advanced" Required="false" Mask="false">false</Config>
+  <Config Name="NO_ZEROCONF" Target="NO_ZEROCONF" Default="true" Mode="" Description="Keep true in bridge mode. Zeroconf discovery of ObscreenOS devices only works with host networking." Type="Variable" Display="advanced" Required="false" Mask="false">true</Config>
+  <Config Name="MALLOC_MMAP_THRESHOLD_" Target="MALLOC_MMAP_THRESHOLD_" Default="1048576" Mode="" Description="Memory tuning recommended by Obscreen. Keep the default." Type="Variable" Display="advanced" Required="false" Mask="false">1048576</Config>
+  <Config Name="MALLOC_TRIM_THRESHOLD_" Target="MALLOC_TRIM_THRESHOLD_" Default="1048576" Mode="" Description="Memory tuning recommended by Obscreen. Keep the default." Type="Variable" Display="advanced" Required="false" Mask="false">1048576</Config>
+</Container>

@@ -1,0 +1,12 @@
+<?xml version="1.0"?>
+<CommunityApplications>
+  <Profile>Official Unraid templates for Obscreen, the self-hosted digital signage Studio (https://obscreen.io), maintained by the Obscreen team.
+
+Obscreen is a commercial product with a free Solo license (1 screen, personal use). The templates in this repository are MIT licensed.
+
+Support: see the Unraid forum support thread linked in each template, or https://github.com/obscreen/obscreen/issues. Documentation: https://docs.obscreen.io</Profile>
+  <Icon>https://raw.githubusercontent.com/obscreen/unraid-templates/main/obscreen-icon.png</Icon>
+  <WebPage>https://obscreen.io</WebPage>
+  <!-- TODO before submission: replace with the Unraid forum support thread URL -->
+  <Forum>https://github.com/obscreen/obscreen/issues</Forum>
+</CommunityApplications>
