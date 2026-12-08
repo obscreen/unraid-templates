@@ -1,6 +1,6 @@
 # Obscreen templates for Unraid
 
-Unraid Community Applications (CA) templates for [Obscreen](https://obscreen.io), the self-hosted digital signage Studio.
+Unraid Community Applications (CA) templates for [Obscreen](https://obscreen.com), the self-hosted digital signage Studio.
 
 | Template | Image |
 | --- | --- |
@@ -8,7 +8,7 @@ Unraid Community Applications (CA) templates for [Obscreen](https://obscreen.io)
 
 ## License note
 
-Obscreen itself is a commercial product. It needs a license file (`obscreen.lic`): a free Solo license (1 screen, personal use) is available at [obscreen.io](https://obscreen.io), and paid plans are available. Upload it in the web setup screen at first start, or put it in `/mnt/user/appdata/obscreen/license`.
+Obscreen itself is a commercial product. It needs a license file (`obscreen.lic`): a free Solo license (1 screen, personal use) is available at [obscreen.com](https://obscreen.com), and paid plans are available. Upload it in the web setup screen at first start, or put it in `/mnt/user/appdata/obscreen/license`.
 
 The files in this repository (templates, metadata, docs) are released under the MIT license.
 
@@ -41,6 +41,6 @@ Then Docker > Add Container > Template: Obscreen.
 
 - Unraid forum support thread: TODO (link added after the thread is created)
 - Issues: https://github.com/obscreen/obscreen/issues
-- Documentation: https://docs.obscreen.io
+- Documentation: https://docs.obscreen.com
 
 The icon is the Obscreen logo, padded to a square.
