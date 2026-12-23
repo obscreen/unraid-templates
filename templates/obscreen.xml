@@ -11,7 +11,7 @@
   <Project>https://obscreen.com</Project>
   <Overview>Obscreen Studio is a self-hosted digital signage server. Its web interface lets you manage playlists, content and the players that display them on your screens.
 
-License: Obscreen is a commercial product. A license file (obscreen.lic) is required: a free Solo license (1 screen, personal use) is available from obscreen.com, and paid Basic and Premium plans are available. Upload the license in the web setup screen at first start, or place obscreen.lic in the license folder.
+License: Obscreen is a commercial product. A license file (obscreen.lic) is required: a free Solo license (1 screen, commercial use allowed) is available from obscreen.com, and paid Basic and Premium plans are available. Upload the license in the web setup screen at first start, or place obscreen.lic in the license folder.
 
 Security: web authentication is disabled by default. Enable it in Settings, General, Security (default credentials are then admin / admin, change them immediately).
 
@@ -24,7 +24,7 @@ Documentation: https://docs.obscreen.com</Overview>
   <Icon>https://raw.githubusercontent.com/obscreen/unraid-templates/main/obscreen-icon.png</Icon>
   <ExtraParams>--health-cmd="curl -fsS -o /dev/null http://localhost:5000/ || exit 1" --health-interval=30s --health-timeout=5s --health-retries=3 --health-start-period=30s</ExtraParams>
   <PostArgs/>
-  <Requires>An Obscreen license file (obscreen.lic). A free Solo license (1 screen, personal use) is available at https://obscreen.com. Upload it in the web setup screen at first start, or place it in the license folder.</Requires>
+  <Requires>An Obscreen license file (obscreen.lic). A free Solo license (1 screen, commercial use allowed) is available at https://obscreen.com. Upload it in the web setup screen at first start, or place it in the license folder.</Requires>
   <License>Proprietary (free Solo license for 1 screen, paid plans available)</License>
   <ExtraSearchTerms>digital signage signage display screen kiosk playlist menu board narrowcasting</ExtraSearchTerms>
   <Date>2026-12-02</Date>
