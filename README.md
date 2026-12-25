@@ -8,7 +8,7 @@ Unraid Community Applications (CA) templates for [Obscreen](https://obscreen.com
 
 ## License note
 
-Obscreen itself is a commercial product. It needs a license file (`obscreen.lic`): a free Solo license (1 screen, commercial use allowed) is available at [obscreen.com](https://obscreen.com), and paid plans are available. Upload it in the web setup screen at first start, or put it in `/mnt/user/appdata/obscreen/license`.
+Obscreen itself is a commercial product. It needs a license file (`obscreen.lic`): a free Solo license (1 screen, personal use only) is available at [obscreen.com](https://obscreen.com), and paid plans are available. Upload it in the web setup screen at first start, or put it in `/mnt/user/appdata/obscreen/license`.
 
 The files in this repository (templates, metadata, docs) are released under the MIT license. That license covers the contents of this repository only: the Obscreen software and the `obscreen/obscreen` Docker image are distributed under their own commercial license (see [obscreen.com](https://obscreen.com)).
 
